@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "ecommerce-ai-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "AI-powered ecommerce ai MCP server for agents. Supports write product description, optimize pricing, summarize reviews. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-ecommerce-ai-mcp = "server:main"
-ecommerce_ai_mcp = "server:main"
+ecommerce-ai-mcp = "ecommerce_ai_mcp.server:main"
+ecommerce_ai_mcp = "ecommerce_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["ecommerce_ai_mcp"]
